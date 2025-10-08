@@ -1,0 +1,4 @@
+Booking_ID Seats
+101 A1,B1
+120 A20,C2
+130 A10
